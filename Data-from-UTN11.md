@@ -109,7 +109,7 @@ The consonant 101D exists as part of a vowel:
 + 102D 1030 101D 103A 1088
 
 
-### Pale Palaung
+## Pale Palaung
 **Consonants**: 1000 1001 1002 1004 1005 "1005 103E" 1006 1007 100A 1010 1011 1012 1014 1015 1016 1018 1019 101A 101B 101C 101D 101F 1021 "101D 103E"
 
 ### Consonants in vowel lists:
@@ -153,5 +153,5 @@ its possible main syllable initial consonant:
 + 1019 1037 1016
 + 1019 1037 1018
 
-### Rumai Palaung
+## Rumai Palaung
 **Consonants**: 1000 1001 1002 1004 1005 1006 1007 100A 1010 1011 1012 1014 1015 1016 1018 1019 101A 101B 101C 108E 101D 101F 1021
