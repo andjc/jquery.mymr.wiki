@@ -1,4 +1,4 @@
-# jquery.mymar: towards better line breaking in web browsers
+# jquery.mymar
 
 ## Information
 
