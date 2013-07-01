@@ -1,7 +1,8 @@
 h1. jquery.mymar
+
 h2. Information
 
-[[Data-from-UTN11|Data from UTN11 v4]]()
+* [[Data from UTN11 v4|Data-from-UTN11]]
 
 h2. Using jQuery.ime
 
