@@ -6,3 +6,5 @@ h2. Information
 
 h2. Using jQuery.mymr
 
+* line breaking
+* [[HTML lists]]
