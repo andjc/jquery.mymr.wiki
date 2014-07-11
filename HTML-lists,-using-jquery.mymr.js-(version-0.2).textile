@@ -12,6 +12,17 @@ if (!window.jQuery) {
 </script>
 </code></pre>
 
+It may be necessary to style the generated list markers. Write rules for @ol li:before@, e.g.
+
+<pre><code class="css'>ol li:before {
+    position: relative;
+    float: left;
+    left: -1.0em;
+    width: 2em;
+    text-align: right;
+}
+
+</code></pre>
 Download "jquery.mymr.0.2.min.js":https://raw.githubusercontent.com/andjc/jquery.mymr/master/min/jquery.mymr.0.2.min.js
 
 Upload script to server and add the following code to page , theme or template:
