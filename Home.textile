@@ -1,4 +1,4 @@
-h1. jQuery.mymar
+h1. jQuery.mymr
 
 h2. Information
 
