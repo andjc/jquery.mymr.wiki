@@ -27,7 +27,7 @@ Upload script to server and add the following code to page , theme or template:
 Next add rules to configure script, e.g:
 
 <pre><code class="html"><script type="text/javascript">
-    var olListType = "myanmar";
+    var olListType = "burmese-consonant";
 </script>
 </code></pre>
 
