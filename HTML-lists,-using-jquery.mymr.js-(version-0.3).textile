@@ -1,6 +1,11 @@
 h2. Add JS
 
-The jQuery.mymr script has been developed to provide an easy way to improve web typography and typesetting for web pages written in the Myanmar script. The script requires jQuery. Many websites currently use jQuery, but if you are uncertain if jQuery is being used, the following code can be added to the website to check for the presence of jQuery:
+The jQuery.mymr script has been developed to provide an easy way to improve web typography and typesetting for web pages written in the Myanmar script. The script requires jQuery. Many websites currently use jQuery, but if it is not in use add the core jQuery library:
+
+<pre><code class="html"><script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js" ></script>
+</code></pre>
+
+But, if you are uncertain if jQuery is being used, the following code can be added to the website instead, to check for the presence of jQuery and insert it if required:
 
 <pre><code class="html"><script>
 if (!window.jQuery) {
@@ -19,32 +24,36 @@ Upload script to server and add the following code to page , theme or template:
 <pre><code class="html"><script type="text/javascript" src="/path/to/jquery.mymr.js"></script></code></pre>
 </code></pre>
 
-Next add rules to initiate and configure script:
+Next add rules to configure script, e.g:
 
 <pre><code class="html"><script type="text/javascript">
-    jQuery(document).ready(function () {
-       mymrLists("ul-list-type","ol-list-type");
-    });
+    var olListType = "myanmar";
 </script>
 </code></pre>
 
-The function @mymrLists()@ takes two possible parameters. The first parameter is the unordered list type being used, the second list type is for ordered lists.
+There are two variables @olListType@ and @ulListType@, to set the list types for ordered and unordered lists.
 
 Supported list types are:
 
 - dash := en-dash is used as a list item marker
-- myanmar := list item makers use Myanmar digits
+- myanmar := list item markers using Myanmar digits
+- shan := list item markers using Shan digits
 - burmese-consonant := list item markers are Burmese consonants in alphabetic order.
 
 Currently you can only specify a single list type, either:
 
-# @mymrLists("dash","")@
-# @mymrLists("","myanmar")@
-# @mymrLists("","burmese-consonant")@
+# @mulListType = "dash"@
+# @olListType = "myanmar"@
+# @olListType = "shan"@
+# @olListType = "burmese-consonant"@
+
+h3. Limitations
 
 Alternating nested lists support will be added before the 1.0 release.
 
 Other list types will be added. Add an "enhancement request":https://github.com/andjc/jquery.mymr/issues if the list types you require are not currently supported.
+
+Currently reversed lists are not supported.
 
 h2. Add CSS3 rules
 
@@ -65,7 +74,7 @@ ol {
 }
 </code></pre>
 
-It is necessary that the value of the @list-style@ rule for the site matches the value used in the @mymrLists()@ function.
+It is necessary that the value of the @list-style@ rule for the site matches the value used in the @olListType@ or @ulListType@ properties.
 
 It may be necessary to style the generated list markers. Write rules for @ol li:before@, e.g.
 
