@@ -1,2 +1,8 @@
+*Myanmar Web Typography*
+
+* "Fonts":http://www.openroad.net.au/myanmarwt/fonts
+
+*jQuery.mymr*
+
 * [[Line breaking]]
 * [[HTML Lists|HTML-lists,-using-jquery.mymr.js-(version-0.3)]]
