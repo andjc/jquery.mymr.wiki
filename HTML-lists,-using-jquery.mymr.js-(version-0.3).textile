@@ -17,7 +17,7 @@ if (!window.jQuery) {
 </script>
 </code></pre>
 
-Download "jquery.mymr.0.2.min.js":https://raw.githubusercontent.com/andjc/jquery.mymr/master/min/jquery.mymr.0.2.min.js
+Download "jquery.mymr.0.3.min.js":https://raw.githubusercontent.com/andjc/jquery.mymr/master/min/jquery.mymr.0.3.min.js
 
 Upload script to server and add the following code to page , theme or template:
 
