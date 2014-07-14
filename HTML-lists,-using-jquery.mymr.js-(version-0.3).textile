@@ -51,9 +51,14 @@ h3. Limitations
 
 Alternating nested lists support will be added before the 1.0 release.
 
-Other list types will be added. Add an "enhancement request":https://github.com/andjc/jquery.mymr/issues if the list types you require are not currently supported.
+Additional list types will be added. Add an "enhancement request":https://github.com/andjc/jquery.mymr/issues if the list types you require are not currently supported.
 
-Currently reversed lists are not supported.
+The following items are on the todo list:
+
+# add support for nested alternating list types
+# add support for reversed attribute  
+# add support for start attribute  
+# add support for counter() and counters() functions 
 
 h2. Add CSS3 rules
 
