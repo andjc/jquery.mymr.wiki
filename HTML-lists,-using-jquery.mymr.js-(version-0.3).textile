@@ -42,7 +42,7 @@ Supported list types are:
 
 Currently you can only specify a single list type, either:
 
-# @mulListType = "dash"@
+# @ulListType = "dash"@
 # @olListType = "myanmar"@
 # @olListType = "shan"@
 # @olListType = "burmese-consonant"@
