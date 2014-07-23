@@ -7,4 +7,4 @@ h2. Information
 h2. Using jQuery.mymr
 
 * [[Line breaking]]
-* [[HTML Lists v. 0.3|HTML-lists,-using-jquery.mymr.js-(version-0.3)]]
+* [[HTML Lists|HTML-lists,-using-jquery.mymr.js-(version-0.4)]]
