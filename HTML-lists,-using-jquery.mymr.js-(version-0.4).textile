@@ -1,8 +1,6 @@
-h2. Add JS
+h2. Configuring jQuery.mymr
 
-
-
-Next add rules to configure script, e.g:
+It is necessary to specify the ordered or unordered list you wish the script to use, e.g:
 
 <pre><code class="html"><script type="text/javascript">
     var olListType = "burmese-consonant";
