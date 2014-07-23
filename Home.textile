@@ -1,9 +1,5 @@
 h1. jQuery.mymr
 
-h2. Information
-
-* [[Data from UTN11 v4|Data-from-UTN11]]
-
 h2. Adding jQuery.mymr
 
 The jQuery.mymr script has been developed to provide an easy way to improve web typography and typesetting for web pages written in the Myanmar script. The script requires jQuery. Many websites currently use jQuery, but if it is not in use add the core jQuery library:
