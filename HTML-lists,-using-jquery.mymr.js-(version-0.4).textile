@@ -34,16 +34,28 @@ There are two variables @olListType@ and @ulListType@, to set the list types for
 
 h3. Supported list types
 
-Supported list types are:
+* Currently you can only specify a single list type.
+* List type specified in javascript, needs to match list type specified in stylesheet.
 
-- dash := en-dash is used as a list item marker
-- myanmar := list item markers using Myanmar digits
-- myanmar-parens := list item markers using Myanmar digits in parentheses
-- myanmar-section := list item markers using Myanmar digits followed by a section marker
-- shan := list item markers using Shan digits
-- burmese-consonant := list item markers are Burmese consonants in alphabetic order.
+h4. Unordered lists
 
-Currently you can only specify a single list type.
+|_. List type  |_. Description  |
+|dash  |en-dash is used as a list item marker |
+
+h4. Numeric lists
+
+|_. List type  |_. Description  |
+|myanmar  |list item markers using Myanmar digits  |
+|myanmar-parens  |list item markers using Myanmar digits in parentheses  |
+|myanmar-section   |list item markers using Myanmar digits followed by a section marker  |
+|shan   |list item markers using Shan digits  |
+
+h4. Alphabetic lists
+
+|_. List type  |_. Description  |
+|burmese-consonant   |list item markers are Burmese consonants in alphabetic order.  |
+
+
 
 h3. Limitations
 
