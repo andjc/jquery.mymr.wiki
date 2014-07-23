@@ -44,11 +44,11 @@ h4. Unordered lists
 
 h4. Numeric lists
 
-|_. List type  |_. Description  |
-|myanmar  |list item markers using Myanmar digits  |
-|myanmar-parens  |list item markers using Myanmar digits in parentheses  |
-|myanmar-section   |list item markers using Myanmar digits followed by a section marker  |
-|shan   |list item markers using Shan digits  |
+|_. List type  |_. Description  |_. Usage notes   |
+|myanmar  |list item markers using Myanmar digits  |   |
+|myanmar-parens  |list item markers using Myanmar digits in parentheses  |   |
+|myanmar-section   |list item markers using Myanmar digits followed by a section marker  |   |
+|shan   |list item markers using Shan digits  |   |
 
 h4. Alphabetic lists
 
