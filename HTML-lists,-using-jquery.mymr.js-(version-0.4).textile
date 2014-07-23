@@ -60,7 +60,7 @@ The following items are on the todo list:
 
 h2. Add CSS3 rules
 
-https://github.com/andjc/jquery.mymr/blob/master/css/mymr.css
+See "mymr.css":https://github.com/andjc/jquery.mymr/blob/master/css/mymr.css for a list of @counter-style rules.
 
 You will need to add the necessary CCS3 rules to your stylesheet for the list type you wish to use. E.g. to add Burmese alphabetic list item markers::
 
