@@ -1,5 +1,7 @@
 h1. jQuery.mymr
 
+These notes are old and need updating. They describe functionality in the script @jQuery.mymr.old.js@. Refer to [[Extended Version]] for working notes on more up to date version.
+
 h2. Adding jQuery.mymr
 
 The jQuery.mymr script has been developed to provide an easy way to improve web typography and typesetting for web pages written in the Myanmar script. The script requires jQuery. Many websites currently use jQuery, but if it is not in use add the core jQuery library:
