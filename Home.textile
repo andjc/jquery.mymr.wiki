@@ -1,4 +1,4 @@
-h1 Myanmar Web typography
+h1. Myanmar Web typography
 
 h2. jQuery.mymr.js
 
