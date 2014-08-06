@@ -4,6 +4,7 @@
 
 *jQuery.mymr.js*
 
+* [[Home]]
 * [[jquery.mymr.js]]
 * [[Line breaking|jquery-line-breaking|]]
 * [[HTML Lists|jquery-html-lists]]
@@ -11,6 +12,7 @@
 
 *mymr.js*
 
+* [[Home]]
 * [[mymr.js]]
 * [[Line breaking|js-line-breaking|]]
 * [[HTML Lists|js-html-lists]]
