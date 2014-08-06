@@ -33,13 +33,3 @@ h3. Using jQuery.mymr
 * [[HTML Lists|jquery-html-lists]]
 
 
-h2. mymr.js
-
-A vanilla Javascript version of the mymr library.
-
-h3. Adding mymr.js
-
-h3. Using mymr.js
-
-* [[Line breaking|js-line-breaking|]]
-* [[HTML Lists|js-html-lists]]
