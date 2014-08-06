@@ -1,8 +1,8 @@
-h1. jQuery.mymr
+h1 Myanmar Web typography
 
-These notes are old and need updating. They describe functionality in the script @jQuery.mymr.old.js@. Refer to [[Extended Version]] for working notes on more up to date version.
+h2. jQuery.mymr.js
 
-h2. Adding jQuery.mymr
+h3. Adding jQuery.mymr
 
 The jQuery.mymr script has been developed to provide an easy way to improve web typography and typesetting for web pages written in the Myanmar script. The script requires jQuery. Many websites currently use jQuery, but if it is not in use add the core jQuery library:
 
@@ -21,13 +21,25 @@ if (!window.jQuery) {
 </script>
 </code></pre>
 
-Download "jquery.mymr.latest.min.js":https://raw.githubusercontent.com/andjc/jquery.mymr/master/min/jquery.mymr.latest.min.js
+Download "jquery.mymr.min.js":https://raw.githubusercontent.com/andjc/jquery.mymr/master/min/jquery.mymr.min.js
 
 Upload script to server and add the following code to page , theme or template:
 
-<pre><code class="html"><script type="text/javascript" src="/path/to/jquery.mymr.latest.min.js"></script></code></pre>
+<pre><code class="html"><script type="text/javascript" src="/path/to/jquery.mymr.min.js"></script></code></pre>
 
-h2. Using jQuery.mymr
+h3. Using jQuery.mymr
 
-* [[Line breaking]]
-* [[HTML Lists|HTML-lists,-using-jquery.mymr.js-(version-0.4)]]
+* [[Line breaking|jquery-line-breaking|]]
+* [[HTML Lists|jquery-html-lists]]
+
+
+h2. mymr.js
+
+A vanilla Javascript version of the mymr library.
+
+h3. Adding mymr.js
+
+h3. Using mymr.js
+
+* [[Line breaking|js-line-breaking|]]
+* [[HTML Lists|js-html-lists]]
