@@ -1,6 +1,6 @@
 *Myanmar Web Typography*
 
-* "Fonts":http://www.openroad.net.au/myanmarwt/fonts
+* [[Fonts]]
 
 *jQuery.mymr.js*
 
