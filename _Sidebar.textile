@@ -2,10 +2,16 @@
 
 * "Fonts":http://www.openroad.net.au/myanmarwt/fonts
 
-*jQuery.mymr*
+*jQuery.mymr.js*
 
-* [[Home]]
-* [[Line breaking]]
-* [[HTML Lists|HTML-lists,-using-jquery.mymr.js-(version-0.4)]]
+* [[jquery.mymr.js]]
+* [[Line breaking|jquery-line-breaking|]]
+* [[HTML Lists|jquery-html-lists]]
+* [[First syllable|jquery-first-syllable]]
 
-* [[Extended Version]]
+*mymr.js*
+
+* [[mymr.js]]
+* [[Line breaking|js-line-breaking|]]
+* [[HTML Lists|js-html-lists]]
+* [[First syllable|js-first-syllable]]
