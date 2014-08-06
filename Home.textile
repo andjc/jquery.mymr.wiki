@@ -1,2 +1,12 @@
 h1. Myanmar Web typography
 
+*Myanmar Web Typography*
+
+* [[Fonts]]
+
+h2. Project javascript solutions
+
+* [[jQuery.mymr.js|jquery.mymr.js]]
+* [[mymr.js]]
+
+h2. External resources
