@@ -1,7 +1,5 @@
 h1. Myanmar Web typography
 
-*Myanmar Web Typography*
-
 * [[Fonts]]
 
 h2. Project javascript solutions
