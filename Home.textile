@@ -1,15 +1,1 @@
-h1. Myanmar Web typography
-
-* [[Fonts]]
-** [[Font specific notes]]
-* [[Lists]]
-
-h2. Project javascript solutions
-
-* [[jQuery.mymr.js|jquery.mymr.js]]
-* [[mymr.js]]
-
-h2. External resources
-
-* "jQuery-unicode-range":https://github.com/infojunkie/jquery-unicode-range
-* "moment.js":https://github.com/moment
+?
